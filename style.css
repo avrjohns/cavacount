@@ -27,10 +27,6 @@ body {
   padding: 3rem 1.75rem;
   max-width: 600px;
 }
-
-/* Only the badge and the numbers get the full comic treatment — everything
-   else stays plain, so the fun bits read as chosen rather than applied
-   uniformly to every element on the page. */
 .eyebrow {
   margin: 0 0 0.75rem;
   font-size: 2.6rem;
