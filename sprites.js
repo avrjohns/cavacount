@@ -3,22 +3,21 @@
 const SPRITE_LAYER = document.getElementById('sprite-layer');
 const TILT_BUTTON = document.getElementById('tilt-button');
 
-// aspect = width / height of the trimmed image; scale sizes each character so a
-// tall, thin one doesn't come out towering over the others.
+// aspect = width / height of the trimmed image
 const SPRITE_IMAGES = [
   { src: 'sprites/spongebob.png', aspect: 0.933, scale: 1.0 },
   { src: 'sprites/curiousgeorge.png', aspect: 0.728, scale: 1.15 },
   { src: 'sprites/manyellowhat.png', aspect: 0.296, scale: 1.75 },
 ];
 const SPRITE_COUNT = 6; // 2 of each, alternating
-const GRAVITY = 1300; // px/s^2, base downward acceleration
+const GRAVITY = 1300; // base downward
 const RESTITUTION = 0.4; // good grief
 const MAX_SPEED = 1900;
 const COLLISION_RESTITUTION = 0.6; // bounce energy when two sprites collide with each other
-const AIR_DRAG = 0.998; // tiny per-frame velocity decay so shake energy settles afterward
-const ANGULAR_DRAG = 0.96; // frame by frame spin decay so tumbling winds back down
-const REST_SPEED = 40; // px/s below which a sprite touching a wall/floor is treated as resting
-const STATIC_FRICTION = 300; // px/s^2 of push needed to start a resting sprite sliding
+const AIR_DRAG = 0.998; // tiny perframe 
+const ANGULAR_DRAG = 0.96; // frame by frame spin decay
+const REST_SPEED = 40; // 
+const STATIC_FRICTION = 300; // 
 
 let gravityX = 0;
 let gravityY = GRAVITY;
@@ -297,8 +296,8 @@ function enableTilt() {
   window.addEventListener('deviceorientation', handleOrientation, true);
 }
 
-const SHAKE_FORCE = 32; // px/s velocity added per unit of device acceleration (m/s^2), per reading
-const SHAKE_MAX_PER_EVENT = 650; // cap per single reading so one spike can't fling something off-screen instantly
+const SHAKE_FORCE = 32;
+const SHAKE_MAX_PER_EVENT = 650;
 
 let lastAcceleration = null;
 
