@@ -1,8 +1,7 @@
-// December 29, 2026, 11:55 PM Pacific (PST, UTC-8 — standard time is in effect
-// in December).
+// December 29, 2026, 11:55 PM Pacific
 const TARGET_DATE = new Date('2026-12-29T23:55:00-08:00');
 
-// Song pool pulled from the "Time Bomb" and "22" Spotify playlists.
+// Song pool BRUHHHHH
 const SONGS = [
   { title: 'Time Bomb', artist: 'Iration', url: 'https://open.spotify.com/track/0KtKac3tvjeGjg6FXcUy7X' },
   { title: 'kisses', artist: 'Slowdive', url: 'https://open.spotify.com/track/7LuPjGUfJqxuW14W4gMrU2' },
@@ -96,9 +95,7 @@ function updateSong(days) {
     songSectionEl.classList.add('hidden');
   }
 }
-
-// Clicking the song swaps in Spotify's embed player with autoplay enabled,
-// so the track starts playing right on the page instead of just linking out.
+//spot link 
 songLinkEl.addEventListener('click', (event) => {
   event.preventDefault();
   const url = songLinkEl.dataset.url;
@@ -145,8 +142,7 @@ function tick() {
 tick();
 if (timer === null && TARGET_DATE - new Date() > 0) timer = setInterval(tick, 1000);
 
-// Photo cover rotation. Listed explicitly (rather than probed at runtime) so the
-// first photo appears immediately instead of waiting on network round-trips.
+// first pic immediate
 const PHOTOS = [
   'photos/photo1.jpg', 'photos/photo2.jpg', 'photos/photo3.jpg', 'photos/photo4.jpg',
   'photos/photo5.jpg', 'photos/photo6.jpg', 'photos/photo7.jpg', 'photos/photo8.jpg',
